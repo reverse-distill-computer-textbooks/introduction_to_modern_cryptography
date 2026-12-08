@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+target/
+.venv/
+
+# Rocq build products
+*.vo
+*.vos
+*.vok
+*.glob
+.*.aux
+
+# TLC build products
+states/
+*_TTrace_*.tla
+*_TTrace_*.bin

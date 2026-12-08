@@ -1,0 +1,87 @@
+[
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Introduction",
+    "part": "Part I · Introduction and Classical Cryptography"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Perfectly Secret Encryption",
+    "part": "Part I · Introduction and Classical Cryptography"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Private-Key Encryption",
+    "part": "Part II · Private-Key (Symmetric) Cryptography"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Message Authentication Codes",
+    "part": "Part II · Private-Key (Symmetric) Cryptography"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · CCA-Security and Authenticated Encryption",
+    "part": "Part II · Private-Key (Symmetric) Cryptography"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Hash Functions and Applications",
+    "part": "Part II · Private-Key (Symmetric) Cryptography"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Practical Constructions of Symmetric-Key Primitives",
+    "part": "Part II · Private-Key (Symmetric) Cryptography"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Theoretical Constructions of Symmetric-Key Primitives",
+    "part": "Part II · Private-Key (Symmetric) Cryptography"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Number Theory and Cryptographic Hardness Assumptions",
+    "part": "Part III · Public-Key (Asymmetric) Cryptography"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Algorithms for Factoring and Computing Discrete Logarithms",
+    "part": "Part III · Public-Key (Asymmetric) Cryptography"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Key Management and the Public-Key Revolution",
+    "part": "Part III · Public-Key (Asymmetric) Cryptography"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · Public-Key Encryption",
+    "part": "Part III · Public-Key (Asymmetric) Cryptography"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · Digital Signature Schemes",
+    "part": "Part III · Public-Key (Asymmetric) Cryptography"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "14 · Post-Quantum Cryptography",
+    "part": "Part III · Public-Key (Asymmetric) Cryptography"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "15 · Advanced Topics in Public-Key Encryption",
+    "part": "Part III · Public-Key (Asymmetric) Cryptography"
+  },
+  {
+    "file": "chapters/a.md",
+    "title": "A · Mathematical Background",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/b.md",
+    "title": "B · Basic Algorithmic Number Theory",
+    "part": "Appendices"
+  }
+]
